@@ -1,0 +1,18 @@
+# run outputs (results you want to share can be copied to figures/ or results/)
+outputs/
+outputs-*/
+*.pkl
+llm_cache.json
+*.tmp
+
+# secrets
+.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store

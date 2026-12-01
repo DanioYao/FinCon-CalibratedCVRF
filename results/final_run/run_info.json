@@ -1,0 +1,31 @@
+{
+  "model_requested": "gpt-4o-mini",
+  "model_versions_reported": [
+    "gpt-4o-mini-2024-07-18"
+  ],
+  "api_calls_this_session": 38526,
+  "cached_calls": 17849,
+  "wall_time_minutes": 60.4,
+  "units": [
+    "TSLA",
+    "GOOG",
+    "NIO",
+    "AMZN",
+    "MSFT",
+    "AAPL",
+    "NFLX",
+    "COIN",
+    "PORT1"
+  ],
+  "rules": [
+    "none",
+    "fixed1",
+    "fixed3",
+    "fixed6",
+    "overlap",
+    "naive",
+    "calibrated"
+  ],
+  "test_runs": 3,
+  "machine": "code in this Python runtime (e.g. Google Colab CPU); LLM inference on OpenAI's servers"
+}

@@ -1,0 +1,632 @@
+{
+  "TSLA|fixed1": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, prioritize HOLD when momentum and trend indicators do not align to minimize risk.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "TSLA|fixed3": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, prioritize HOLD unless momentum and trend indicators clearly align.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "Capitalize on clear downtrends by SELLING to profit from falling prices, avoiding holding positions in such conditions.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, prioritize a conservative HOLD to mitigate risk and avoid unnecessary losses."
+  ],
+  "TSLA|fixed6": [
+    "Prioritize short-term momentum to determine the next day's direction.",
+    "Confirm direction using the medium-term trend.",
+    "Only take positions when momentum and trend indicators agree, especially in high volatility.",
+    "After a risk alert, adopt a more conservative approach and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "Capitalize on falling prices by selling when there is a clear downtrend.",
+    "Reevaluate the trading strategy after recent losses.",
+    "In cases of conflicting signals, prioritize a HOLD position."
+  ],
+  "TSLA|overlap": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "When volatility is high, take a position only if momentum and trend agree; otherwise HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "TSLA|naive": [
+    "Only act on short-term momentum when it aligns with the medium-term trend.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high-volatility situations, prioritize a HOLD position unless momentum and trend indicators clearly align.",
+    "After a risk alert, adopt a more conservative approach and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "Capitalize on falling prices only when there is a clear downtrend supported by both momentum and trend indicators.",
+    "If recent trades have lost money, reevaluate the current trading strategy.",
+    "In cases of conflicting signals, adopt a conservative HOLD position to avoid unnecessary losses."
+  ],
+  "TSLA|calibrated": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, only take a position when both momentum and trend indicators agree; otherwise, HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when a clear downtrend is identified to capitalize on falling prices.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "GOOG|fixed1": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility conditions, prioritize holding positions unless short-term momentum and medium-term trend indicators clearly align.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "GOOG|fixed3": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility conditions, prioritize SELL when momentum and trend indicators align, rather than defaulting to HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when both short-term momentum and medium-term trend indicators confirm a clear downtrend.",
+    "After a series of losing trades, reassess the current strategy and reduce exposure.",
+    "When faced with conflicting signals, prioritize a cautious approach and consider reducing exposure."
+  ],
+  "GOOG|fixed6": [
+    "Use short-term momentum to judge the next day's direction, but confirm with medium-term trends.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, only take positions when momentum and trend indicators align; otherwise, prioritize caution and HOLD.",
+    "After a risk alert, adopt a more conservative stance and reduce exposure.",
+    "Avoid making rapid changes between BUY and HOLD without clear signal confirmation.",
+    "Short only when there is a clear downtrend; avoid aggressive positions in uncertain conditions.",
+    "Reassess the current strategy after consecutive losing trades.",
+    "When indicators conflict, prioritize caution and HOLD."
+  ],
+  "GOOG|overlap": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "When volatility is high, take a position only if momentum and trend agree; otherwise HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "GOOG|naive": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, only take positions when both momentum and trend indicators align positively; otherwise, prioritize caution and HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and HOLD day to day without a clear change in signals.",
+    "SELL (short) only when there is a clear downtrend supported by both momentum and trend indicators, avoiding trades in uncertain conditions.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, prioritize caution and HOLD to prevent unnecessary losses, especially in volatile markets."
+  ],
+  "GOOG|calibrated": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high-volatility environments, prioritize a conservative approach and HOLD unless momentum and trend indicators clearly agree.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "NIO|fixed1": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, only take a position when both momentum and trend indicators agree; otherwise, HOLD or SELL if a clear downtrend is present.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "NIO|fixed3": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, prioritize selling short when momentum and trend indicators clearly align.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "Capitalize on clear downtrends by selling short rather than holding positions.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, prioritize selling short over holding to avoid losses."
+  ],
+  "NIO|fixed6": [
+    "Use short-term momentum to gauge the next day's direction, but confirm with medium-term trends.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, only take a position if both momentum and trend agree; otherwise, prioritize caution and HOLD.",
+    "After a risk alert, significantly reduce exposure and reassess market conditions.",
+    "Avoid flipping between BUY and SELL without clear and consistent signals.",
+    "SELL (short) only when both short-term momentum and medium-term trend indicate a clear downtrend.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, prioritize caution and HOLD to avoid unnecessary risks."
+  ],
+  "NIO|overlap": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "When volatility is high, take a position only if momentum and trend agree; otherwise HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "NIO|naive": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, only take a position when both momentum and trend agree; otherwise, HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when both short-term momentum and medium-term trend indicate a clear downtrend.",
+    "After a series of losing trades, reassess the current strategy and adjust accordingly.",
+    "When signals conflict, prioritize holding over taking a position."
+  ],
+  "NIO|calibrated": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "When volatility is high, take a position only if momentum and trend agree; otherwise HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "AMZN|fixed1": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility situations with conflicting signals, prioritize SELL to capitalize on downtrends while managing risk effectively.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "AMZN|fixed3": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility conditions, only take a position when momentum and trend signals align; otherwise, prioritize a SELL or BUY decision over HOLD.",
+    "After a risk alert, adopt a more conservative stance and reduce exposure to minimize potential losses.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when both short-term momentum and medium-term trend indicate a clear downtrend to capitalize on falling prices.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When momentum and trend signals conflict, prioritize a SELL or BUY decision based on the stronger signal to avoid unnecessary losses."
+  ],
+  "AMZN|fixed6": [
+    "Use short-term momentum to assess the next day's direction, but be cautious in volatile conditions.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, only take a position if momentum and trend agree; otherwise, prioritize a HOLD.",
+    "After a risk alert, adopt a more conservative stance and reduce exposure.",
+    "Avoid making conflicting trades day to day without clear signal changes, especially in volatile markets.",
+    "Only SELL when a clear downtrend is established, ensuring profits during price declines.",
+    "Learn from recent results: if recent trades lost money, reassess the current approach and avoid aggressive actions.",
+    "When signals conflict, prioritize a HOLD position to avoid unnecessary losses."
+  ],
+  "AMZN|overlap": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "When volatility is high, take a position only if momentum and trend agree; otherwise HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "AMZN|naive": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, only take a position when both momentum and trend indicators agree; otherwise, HOLD.",
+    "After a risk alert, adopt a more conservative approach and reduce exposure.",
+    "Avoid flipping between BUY and HOLD day to day without a clear change in signals.",
+    "Capitalize on clear uptrends by taking BUY positions to profit from rising prices.",
+    "Learn from recent results: if recent trades lost money, reassess the current approach.",
+    "When signals conflict, prioritize a HOLD position."
+  ],
+  "AMZN|calibrated": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "When volatility is high, take a position only if momentum and trend agree; otherwise HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "MSFT|fixed1": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, prioritize HOLD over taking positions unless both momentum and trend indicators align, and avoid aggressive trading strategies.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "MSFT|fixed3": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility conditions, prioritize HOLD unless both momentum and trend indicators clearly align.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "Capitalize on clear downtrends by executing SELL decisions when both momentum and trend indicators confirm.",
+    "After a series of losing trades, reassess the current approach and adjust strategies accordingly.",
+    "In cases of conflicting signals, prioritize HOLD to avoid unnecessary losses."
+  ],
+  "MSFT|fixed6": [
+    "Use short-term momentum and medium-term trend indicators to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, only take a position if both momentum and trend indicators agree.",
+    "After a risk alert, prioritize a HOLD to reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) only when both short-term momentum and medium-term trend indicate a clear downtrend.",
+    "If recent trades lost money, reassess the current approach and be more conservative.",
+    "When signals conflict, prioritize a HOLD to avoid unnecessary losses."
+  ],
+  "MSFT|overlap": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility conditions, prioritize holding positions unless both momentum and trend indicators align.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "MSFT|naive": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, prioritize a HOLD unless both momentum and trend indicators strongly agree on a position.",
+    "After a risk alert, adopt a more conservative stance and reduce exposure.",
+    "Avoid making aggressive trades in uncertain conditions; prioritize HOLD to mitigate risks.",
+    "SELL (short) only when there is a clear downtrend supported by momentum and trend indicators.",
+    "If recent trades have incurred losses, reassess the strategy and adjust to mitigate further risks.",
+    "When signals conflict, prioritize a HOLD to avoid unnecessary risks and potential losses."
+  ],
+  "MSFT|calibrated": [
+    "Use short-term momentum to assess the next day's direction, but prioritize risk management in volatile conditions.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, only take a position if both momentum and trend indicators agree; otherwise, HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when both short-term momentum and medium-term trend indicate a clear downtrend.",
+    "If recent trades have lost money, reassess the current strategy and be more conservative.",
+    "When signals conflict, prioritize a HOLD decision to avoid unnecessary losses."
+  ],
+  "AAPL|fixed1": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, prioritize holding positions unless momentum and trend indicators clearly agree on a direction, and avoid aggressive trading.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "AAPL|fixed3": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, prioritize taking positions only when both momentum and trend indicators align positively.",
+    "After a risk alert, adopt a more conservative stance and reduce exposure to limit potential losses.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "Actively SELL (short) when clear downtrends are identified to capitalize on falling prices.",
+    "Continuously evaluate recent trade outcomes to adjust strategies and improve decision-making.",
+    "When signals conflict, prioritize risk management and HOLD to avoid losses."
+  ],
+  "AAPL|fixed6": [
+    "Utilize short-term momentum to inform trading direction, but confirm with medium-term trend indicators.",
+    "Confirm trading direction with medium-term trend indicators.",
+    "In high volatility, only take positions when momentum and trend indicators agree; otherwise, prioritize a HOLD.",
+    "After a risk alert, adopt a more conservative stance and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "Engage in short selling only when a clear downtrend is established and signals align.",
+    "Learn from recent results: if recent trades lost money, reassess the current approach.",
+    "When signals conflict, prioritize a HOLD position to avoid losses."
+  ],
+  "AAPL|overlap": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "When volatility is high, take a position only if momentum and trend agree; otherwise HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "AAPL|naive": [
+    "Act decisively on positive short-term momentum when supported by medium-term trends.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, prioritize taking advantage of strong momentum signals rather than holding back.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "Only initiate SELL positions when there is a clear downtrend supported by both momentum and trend indicators.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "AAPL|calibrated": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "When volatility is high, take a position only if momentum and trend agree; otherwise HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "NFLX|fixed1": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility conditions, prioritize HOLD over aggressive positions, especially when momentum and trend indicators are negative.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "NFLX|fixed3": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility conditions, only take positions when momentum and trend indicators align.",
+    "In high volatility conditions, prioritize HOLD positions to mitigate risk.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "Capitalize on clear downtrends by short-selling when both momentum and trend indicators confirm bearish signals.",
+    "After a risk alert, prioritize capital preservation and reduce exposure.",
+    "In cases of conflicting signals, always choose to HOLD to avoid unnecessary losses."
+  ],
+  "NFLX|fixed6": [
+    "Use short-term momentum to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, only take positions when momentum and trend indicators align.",
+    "After a risk alert, adopt a more aggressive stance to reduce exposure.",
+    "Avoid making rapid changes between BUY and SELL without clear signal confirmation.",
+    "Sell when a clear downtrend is established to capitalize on falling prices.",
+    "Reassess the current strategy if recent trades have resulted in losses.",
+    "When faced with conflicting signals, prioritize holding positions."
+  ],
+  "NFLX|overlap": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "When volatility is high, take a position only if momentum and trend agree; otherwise HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "NFLX|naive": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, only take positions when short-term momentum and medium-term trend indicators align; otherwise, prioritize a HOLD.",
+    "After a risk alert, adopt a more conservative stance and reduce exposure.",
+    "Avoid making rapid changes between BUY and SELL without clear and consistent signals.",
+    "SELL (short) when the downtrend is clear and confirmed by both momentum and trend indicators to capitalize on falling prices.",
+    "After a series of losing trades, reassess the current strategy and adjust positions to align with prevailing market conditions.",
+    "When signals conflict, prioritize a HOLD position to mitigate risk."
+  ],
+  "NFLX|calibrated": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "When volatility is high, take a position only if momentum and trend agree; otherwise HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "COIN|fixed1": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility conditions, prioritize short positions when momentum and trend indicators are clearly aligned.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear and volatility is high; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "COIN|fixed3": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility conditions, prioritize HOLD over aggressive positions unless both momentum and trend indicators are clearly aligned.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "Only SELL when there is a clear downtrend supported by both momentum and trend indicators, avoiding unnecessary risks.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "In cases of conflicting signals, prioritize a HOLD decision to mitigate risk and avoid losses."
+  ],
+  "COIN|fixed6": [
+    "Use short-term momentum to gauge the next day's direction, confirming with trend indicators.",
+    "Utilize medium-term trends to validate short-term momentum before making trading decisions.",
+    "In high volatility, only take a position if momentum and trend indicators align; otherwise, prioritize HOLD.",
+    "After a risk alert, adopt a more conservative stance and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when there is a clear downtrend to profit from declining prices.",
+    "Learn from recent results: if recent trades lost money, reassess the current approach.",
+    "When signals conflict, prioritize a HOLD decision to mitigate unnecessary risk."
+  ],
+  "COIN|overlap": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, prioritize SELL positions when momentum and trend indicators clearly agree.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear and confirmed by both momentum and trend indicators.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "COIN|naive": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility conditions, prioritize HOLD over aggressive positions unless momentum and trend indicators are clearly aligned.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals, especially in volatile markets.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, prioritize HOLD to avoid losses in uncertain conditions."
+  ],
+  "COIN|calibrated": [
+    "Utilize short-term momentum to assess the next day's market direction.",
+    "Confirm market direction using the medium-term trend.",
+    "In high volatility, only take a position when momentum and trend signals agree.",
+    "After a risk alert, adopt a more conservative stance and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when both momentum and trend indicate a clear downtrend.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, prioritize caution and HOLD."
+  ],
+  "PORT1|fixed1": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility situations, prioritize holding positions unless momentum and trend signals clearly align, and avoid making trades that could exacerbate losses.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "PORT1|fixed3": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, prioritize holding positions to minimize potential losses.",
+    "After a risk alert, significantly reduce exposure to minimize potential losses.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When faced with conflicting signals, prioritize holding positions to avoid unnecessary losses."
+  ],
+  "PORT1|fixed6": [
+    "Use short-term momentum to judge the next day's direction.",
+    "Use the medium-term trend to confirm direction.",
+    "In high volatility, prioritize HOLD to minimize unnecessary risks.",
+    "After a risk alert, adopt a conservative approach to reduce exposure.",
+    "Avoid making trades without clear alignment in momentum and trend signals.",
+    "Short when a clear downtrend is evident to capitalize on falling prices.",
+    "Reassess the trading strategy after consecutive losses to identify potential flaws.",
+    "When faced with conflicting signals, prioritize HOLD to avoid unnecessary risks."
+  ],
+  "PORT1|overlap": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, prioritize holding positions when momentum and trend signals conflict to avoid unnecessary losses and reduce exposure.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "PORT1|naive": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "In high volatility, prioritize HOLD positions when momentum and trend signals conflict.",
+    "After a risk alert, adopt a conservative stance and prioritize risk management.",
+    "Avoid flipping between BUY and SELL without clear changes in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, always prioritize a HOLD position to mitigate risk."
+  ],
+  "PORT1|calibrated": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "When volatility is high, take a position only if momentum and trend agree; otherwise HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "TSLA|none": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "When volatility is high, take a position only if momentum and trend agree; otherwise HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "GOOG|none": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "When volatility is high, take a position only if momentum and trend agree; otherwise HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "NIO|none": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "When volatility is high, take a position only if momentum and trend agree; otherwise HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "AMZN|none": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "When volatility is high, take a position only if momentum and trend agree; otherwise HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "MSFT|none": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "When volatility is high, take a position only if momentum and trend agree; otherwise HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "AAPL|none": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "When volatility is high, take a position only if momentum and trend agree; otherwise HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "NFLX|none": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "When volatility is high, take a position only if momentum and trend agree; otherwise HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "COIN|none": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "When volatility is high, take a position only if momentum and trend agree; otherwise HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ],
+  "PORT1|none": [
+    "Use short-term momentum (1- and 5-day returns) to judge the next day's direction.",
+    "Use the medium-term trend (20-day return and price versus its 20-day average) to confirm direction.",
+    "When volatility is high, take a position only if momentum and trend agree; otherwise HOLD.",
+    "After a risk alert, be more conservative and reduce exposure.",
+    "Avoid flipping between BUY and SELL day to day without a clear change in signals.",
+    "SELL (short) when the downtrend is clear; profits are possible when prices fall.",
+    "Learn from recent results: if recent trades lost money, question the current approach.",
+    "When signals conflict, HOLD."
+  ]
+}

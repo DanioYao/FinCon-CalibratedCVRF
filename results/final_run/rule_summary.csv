@@ -1,0 +1,8 @@
+rule,updates that rewrote,...on noise (|z|<=1),placebo rewrites,avg CR %,avg SR,avg MDD %
+none,0 of 27,-,0.0,17.94,0.95,11.55
+fixed1,27 of 27,16 of 27,1.0,12.49,0.48,20.0
+fixed3,27 of 27,17 of 27,3.0,22.3,0.67,18.29
+fixed6,27 of 27,18 of 27,6.0,9.03,0.6,4.99
+overlap,5 of 27,2 of 5,0.0,15.64,0.84,14.69
+naive,25 of 27,19 of 25,3.555555555555556,13.34,0.9,9.09
+calibrated,5 of 27,0 of 5,0.5555555555555556,15.08,1.1,8.52
