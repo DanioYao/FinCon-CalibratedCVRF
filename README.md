@@ -23,9 +23,6 @@ In FinCon's own GOOG run (Fig. 8), the first comparison, between two episodes th
 starting beliefs, agreed on only 46.9% of days, which calls for a large rewrite on a gap that can only
 be noise. Beliefs learned this way overfit the training period and are then frozen for trading.
 
-**Question:** when an LLM agent learns from noisy results, how much should each update change its
-beliefs?
-
 ## Setup
 
 ```bash
