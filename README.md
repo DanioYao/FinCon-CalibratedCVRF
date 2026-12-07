@@ -23,10 +23,13 @@ In FinCon's own GOOG run (Fig. 8), the first comparison, between two episodes th
 starting beliefs, agreed on only 46.9% of days, which calls for a large rewrite on a gap that can only
 be noise. Beliefs learned this way overfit the training period and are then frozen for trading.
 
+**Question:** when an LLM agent learns from noisy results, how much should each update change its
+beliefs?
+
 ## Setup
 
 ```bash
-git clone <this repo> && cd FinCon-CalibratedCVRF
+git clone https://github.com/DanioYao/FinCon-CalibratedCVRF && cd FinCon-CalibratedCVRF
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 export OPENAI_API_KEY=sk-...                            # Windows: $env:OPENAI_API_KEY="sk-..."
@@ -110,12 +113,46 @@ advantage that is believed to be real.
 Same idea as calibrated preference optimization: trust an observed gap only as much as its
 signal-to-noise ratio supports.
 
-### Implementation
+### How the code works
 
-- `calibrated_cvrf/step_size.py`: `evidence` (better episode, overlap, z), `shrinkage`, `step_size`.
-- `calibrated_cvrf/update.py`: the risk-control prompt. The code keeps at most m of the proposed edits.
-- `calibrated_cvrf/agent.py`: the daily manager decision, FinCon's CVaR alert, and the portfolio's
-  sign-constrained mean-variance optimizer (FinCon Eq. 1).
+The pipeline runs in four steps, each saving its output for the next.
+
+**1. `prepare_data.py`: settings and data.** Writes the experiment settings (`calibrated_cvrf/config.py`
+defaults plus your command-line options) to `outputs/config.json`, downloads daily prices from Yahoo
+Finance and computes the features the analyst report uses (`data.py`). Each unit gets its training and
+test dates.
+
+**2. `train.py`: CVRF training for every rule** (`experiment.py`).
+- **Episodes 1 and 2** run once per unit with the initial 8 beliefs and are shared by every rule, so all
+  rules start from the same comparison (the placebo).
+- **One episode** (`agent.py`) is one pass through the training period. Each day the manager LLM gets
+  the analyst report, its numbered beliefs, its recent PnL and, if the CVaR alert fired, a warning, and
+  returns BUY, SELL or HOLD with a reason. The next day's return scores the action. For Portfolio 1, one
+  call returns a direction per stock and the mean-variance optimizer (FinCon Eq. 1) sizes the positions.
+- **After each episode from 2 on**, `update.py` compares the last two episodes:
+  1. `step_size.py` picks the better episode, computes the overlap of their decisions and z from the
+     daily PnL differences, and turns that into m for the rule being trained (0, 1, 3, 6, the overlap
+     formula or the calibrated formula).
+  2. If m = 0, the beliefs carry over unchanged and no LLM call is made.
+  3. Otherwise the risk-control LLM gets both episodes' summaries, the days where they acted differently
+     (largest PnL gaps first) and the better episode's beliefs, explains why the better one earned more,
+     and proposes edits. The code keeps at most m of them, starting from the better episode's beliefs.
+- Episodes 3 and 4 run with the updated beliefs, and a final update after episode 4 gives each rule's
+  final beliefs. Every update is logged to `updates.csv` (overlap, z, rules allowed, rules changed).
+
+**3. `evaluate.py`: testing.** Each rule's final beliefs are frozen and run on the unseen test period
+3 times (`--test-runs`). No updates happen during testing.
+
+**4. `summarize.py`: results.** Computes CR, Sharpe and max drawdown (`metrics.py`), takes the median
+test run, pools return differences over units with 5-day block-bootstrap CIs, runs the diagnostics
+(rewrites on noise, placebo, step size against evidence, run-to-run spread) and writes the tables,
+figures and `outputs/results.md`.
+
+**LLM calls and caching** (`llm.py`). Every call goes through one wrapper. Its cache key is a hash of
+the model, temperature, messages and a tag (for example `train|calibrated|ep3`), so identical prompts
+are never paid for twice and a rerun replays the same answers. The API key is read from the
+environment, Colab Secrets or a prompt; `--mock` returns random but repeatable answers so the whole
+pipeline can be tested for free. Units and rules run in parallel threads.
 
 ## Data
 
@@ -123,8 +160,9 @@ signal-to-noise ratio supports.
   2021-09-01 so 20-day features exist on day one.
 - **Analyst report shown to the LLM:** 1-, 5- and 20-day returns, 20-day volatility, and price versus its
   20-day average. Only past data is used; the next day's return only scores the action.
-- **Not included:** FinCon's news (paid Refinitiv), 10-Q/10-K filings, Zacks reports and earnings-call
-  audio.
+- **Not included:** FinCon's other inputs (news, 10-Q/10-K filings, analyst reports and earnings-call
+  audio) come from paid subscriptions or proprietary data sources that are not publicly available, so
+  only public price data is used. This also keeps the setup reproducible.
 
 ## Experiment
 
@@ -232,10 +270,25 @@ outputs/           run outputs (git-ignored)
 
 ## References
 
-- Yu et al. (2024). *FinCon: A Synthesized LLM Multi-Agent System with Conceptual Verbal Reinforcement
-  for Enhanced Financial Decision Making.* NeurIPS 2024. arXiv:2407.06567.
-- James, W. & Stein, C. (1961). Estimation with quadratic loss. *Proc. Fourth Berkeley Symposium.*
 - Efron, B. & Morris, C. (1973). Stein's estimation rule and its competitors: an empirical Bayes
-  approach. *JASA* 68(341).
-- Künsch, H. (1989). The jackknife and the bootstrap for general stationary observations. *Annals of
-  Statistics* 17(3).
+  approach. *Journal of the American Statistical Association* 68(341):117–130.
+- Efron, B. (2011). Tweedie's formula and selection bias. *Journal of the American Statistical
+  Association* 106(496):1602–1614.
+- James, W. & Stein, C. (1961). Estimation with quadratic loss. *Proceedings of the Fourth Berkeley
+  Symposium on Mathematical Statistics and Probability*, vol. 1, 361–379.
+- Künsch, H. R. (1989). The jackknife and the bootstrap for general stationary observations. *The Annals
+  of Statistics* 17(3):1217–1241.
+- Pryzant, R., Iter, D., Li, J., Lee, Y. T., Zhu, C. & Zeng, M. (2023). Automatic prompt optimization
+  with "gradient descent" and beam search. *EMNLP 2023*.
+- Rockafellar, R. T. & Uryasev, S. (2000). Optimization of conditional value-at-risk. *Journal of Risk*
+  2(3):21–41.
+- Shinn, N., Cassano, F., Gopinath, A., Narasimhan, K. & Yao, S. (2023). Reflexion: Language agents with
+  verbal reinforcement learning. *NeurIPS 2023*.
+- Yang, C., Wang, X., Lu, Y., Liu, H., Le, Q. V., Zhou, D. & Chen, X. (2024). Large language models as
+  optimizers. *ICLR 2024*.
+- Yu, Y., Yao, Z., Li, H., Deng, Z., Jiang, Y., Cao, Y., Chen, Z., Suchow, J. W., Cui, Z., Liu, R.,
+  Xu, Z., Zhang, D., Subbalakshmi, K., Xiong, G., He, Y., Huang, J., Li, D. & Xie, Q. (2024). FinCon: A
+  synthesized LLM multi-agent system with conceptual verbal reinforcement for enhanced financial
+  decision making. *NeurIPS 2024*. arXiv:2407.06567.
+- Yuksekgonul, M., Bianchi, F., Boen, J., Liu, S., Huang, Z., Guestrin, C. & Zou, J. (2024). TextGrad:
+  Automatic "differentiation" via text. arXiv:2406.07496.
