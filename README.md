@@ -57,7 +57,7 @@ python summarize.py                    # tables, statistics, plots -> outputs/re
 ```
 
 Every LLM response is cached in `outputs/llm_cache.json`, so a rerun only pays for new calls. The prompts
-and cache keys are identical to the Colab notebook's (checked: all 58,608 keys of a full mock run match),
+and cache keys are identical to the Colab notebook's,
 so the notebook's cache (saved to Google Drive) can be copied into `outputs/` to reproduce that run at
 no cost.
 
